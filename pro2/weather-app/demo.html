@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - Demo Mode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="app-title">
+                <span class="weather-icon">⛅</span>
+                WeatherNow - Demo
+            </h1>
+            <p style="color: rgba(255,255,255,0.8); text-align: center; margin-top: 1rem;">
+                🎯 Demo version with sample data - Get your API key to use the full app!
+            </p>
+        </header>
+
+        <!-- Main Weather Display -->
+        <main class="weather-display">
+            <!-- Current Weather Card -->
+            <div class="weather-card current-weather">
+                <div class="weather-header">
+                    <div class="location-info">
+                        <h2>London, GB</h2>
+                        <p>Friday, September 6, 2025</p>
+                    </div>
+                    <div class="weather-icon-main">
+                        <img src="https://openweathermap.org/img/wn/04d@2x.png" alt="Cloudy">
+                    </div>
+                </div>
+                
+                <div class="weather-main">
+                    <div class="temperature">
+                        <span>18</span>°C
+                    </div>
+                    <div class="weather-description">
+                        <p>Partly Cloudy</p>
+                        <p>Feels like 20°C</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Weather Details Grid -->
+            <div class="weather-details">
+                <div class="detail-card">
+                    <div class="detail-icon">💨</div>
+                    <div class="detail-content">
+                        <h3>Wind Speed</h3>
+                        <p>15 km/h</p>
+                    </div>
+                </div>
+                
+                <div class="detail-card">
+                    <div class="detail-icon">💧</div>
+                    <div class="detail-content">
+                        <h3>Humidity</h3>
+                        <p>72%</p>
+                    </div>
+                </div>
+                
+                <div class="detail-card">
+                    <div class="detail-icon">👁️</div>
+                    <div class="detail-content">
+                        <h3>Visibility</h3>
+                        <p>10 km</p>
+                    </div>
+                </div>
+                
+                <div class="detail-card">
+                    <div class="detail-icon">🌡️</div>
+                    <div class="detail-content">
+                        <h3>Pressure</h3>
+                        <p>1013 hPa</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5-Day Forecast -->
+            <div class="forecast-container">
+                <h3 class="forecast-title">5-Day Forecast</h3>
+                <div class="forecast-grid">
+                    <div class="forecast-card">
+                        <div class="forecast-day">Today</div>
+                        <img src="https://openweathermap.org/img/wn/04d@2x.png" alt="Cloudy" class="forecast-icon">
+                        <div class="forecast-description">partly cloudy</div>
+                        <div class="forecast-temps">
+                            <span class="forecast-high">22°</span>
+                            <span class="forecast-low">15°</span>
+                        </div>
+                    </div>
+                    <div class="forecast-card">
+                        <div class="forecast-day">Sat</div>
+                        <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="Rainy" class="forecast-icon">
+                        <div class="forecast-description">light rain</div>
+                        <div class="forecast-temps">
+                            <span class="forecast-high">19°</span>
+                            <span class="forecast-low">12°</span>
+                        </div>
+                    </div>
+                    <div class="forecast-card">
+                        <div class="forecast-day">Sun</div>
+                        <img src="https://openweathermap.org/img/wn/01d@2x.png" alt="Sunny" class="forecast-icon">
+                        <div class="forecast-description">clear sky</div>
+                        <div class="forecast-temps">
+                            <span class="forecast-high">25°</span>
+                            <span class="forecast-low">16°</span>
+                        </div>
+                    </div>
+                    <div class="forecast-card">
+                        <div class="forecast-day">Mon</div>
+                        <img src="https://openweathermap.org/img/wn/02d@2x.png" alt="Partly Cloudy" class="forecast-icon">
+                        <div class="forecast-description">few clouds</div>
+                        <div class="forecast-temps">
+                            <span class="forecast-high">23°</span>
+                            <span class="forecast-low">14°</span>
+                        </div>
+                    </div>
+                    <div class="forecast-card">
+                        <div class="forecast-day">Tue</div>
+                        <img src="https://openweathermap.org/img/wn/03d@2x.png" alt="Cloudy" class="forecast-icon">
+                        <div class="forecast-description">scattered clouds</div>
+                        <div class="forecast-temps">
+                            <span class="forecast-high">21°</span>
+                            <span class="forecast-low">13°</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Setup Instructions -->
+        <div style="background: rgba(255,255,255,0.1); border-radius: 20px; padding: 2rem; margin-top: 2rem; backdrop-filter: blur(15px);">
+            <h3 style="text-align: center; margin-bottom: 1rem;">🚀 Ready to use the real app?</h3>
+            <ol style="color: rgba(255,255,255,0.9); line-height: 1.6;">
+                <li>Get your free API key from <a href="https://openweathermap.org/api" target="_blank" style="color: #ffd700;">OpenWeatherMap</a></li>
+                <li>Open <code style="background: rgba(0,0,0,0.3); padding: 0.2rem 0.5rem; border-radius: 4px;">js/weather.js</code></li>
+                <li>Replace <code style="background: rgba(0,0,0,0.3); padding: 0.2rem 0.5rem; border-radius: 4px;">'YOUR_API_KEY_HERE'</code> with your API key</li>
+                <li>Open <code style="background: rgba(0,0,0,0.3); padding: 0.2rem 0.5rem; border-radius: 4px;">index.html</code> and enjoy! 🌤️</li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>
